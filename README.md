@@ -4,9 +4,8 @@
 ### In the making
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Data%20Science%20%26%20Analytics-000000?style=for-the-badge&border=333333" />
+  <img src="https://img.shields.io/badge/Data%20%26%20Analytics-000000?style=for-the-badge&border=333333" />
   <img src="https://img.shields.io/badge/Machine%20Learning%20%26%20AI-000000?style=for-the-badge&border=333333" />
-  <img src="https://img.shields.io/badge/Econometrics%20%26%20Causal%20Inference-000000?style=for-the-badge&border=333333" />
 </p>
 
 <p align="center">
@@ -20,16 +19,12 @@
 
 ---
 
-MSc in **Economic Data Analytics** (*Applied Economics*), **University of Padua**.  
+MSc in **Data Analytics**, **University of Padua**.  
 BSc in **Business Administration and Management**, **Ca' Foscari University of Venice**.
 
-Quantitative background in economics, advanced econometrics, and causal inference. Over the past two years, my focus has shifted toward **Data Science, Machine Learning, and AI systems**, developing these skills through both academic work and personal projects, research, and real-world applications.
+Quantitative background in Data, Machine Learning and Econometrics. Currently working as a **Data Engineer at SDG Group**, focusing on **Data Engineering and Analytics**, including data processing, integration, and the development of data architectures and analytical solutions.
 
-I mostly learn by doing, focusing on building and deploying end-to-end projects: I am passionate about researching and developing machine learning systems, ranging from LLM and speech model fine-tuning to autonomous agents, causal inference, and scalable data pipelines. 
-
-My work focuses on understanding complex datasets, developing appropriate modeling approaches, and applying quantitative methods to extract meaningful insights and solve problems.
-
-I am currently seeking a **Data Scientist / Business Analyst** role in a dynamic environment where I can tackle complex data challenges, ship real-world models, and continuously grow my technical skills on the job.
+I mostly learn by doing, focusing on building and deploying end-to-end projects: I am passionate about researching and developing Machine Learning systems, ranging from LLM and speech model fine-tuning to autonomous agents, Causal Inference and Predictive Modeling.
 
 
 ---
@@ -162,14 +157,16 @@ flowchart LR
     B --> C["Evaluation & Production Deployment<br><i>Statistical Inference, Backtesting, FastAPI, Docker /i>"]
 ```
 
+
 ## Tech Stack & Competencies
 
 | Category | Technologies & Tools |
 |---|---|
 | **Languages** | ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-111111?style=flat-square&logo=r&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-111111?style=flat-square&logo=mysql&logoColor=white) |
 | **ML & Data Science** | ![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=flat-square&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-111111?style=flat-square&logo=scikitlearn&logoColor=white) ![LightGBM](https://img.shields.io/badge/LightGBM-111111?style=flat-square) ![Pandas](https://img.shields.io/badge/Pandas-111111?style=flat-square&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-111111?style=flat-square&logo=numpy&logoColor=white) |
-| **Geospatial & Econometrics** | ![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-111111?style=flat-square&logo=google&logoColor=white) ![GeoPandas](https://img.shields.io/badge/GeoPandas-111111?style=flat-square&logo=pandas&logoColor=white) ![QGIS](https://img.shields.io/badge/QGIS-111111?style=flat-square&logo=qgis&logoColor=white) ![Causal Inference](https://img.shields.io/badge/Causal%20Inference-111111?style=flat-square) |
+| **Cloud & Databases** | ![AWS](https://img.shields.io/badge/AWS-111111?style=flat-square&logo=amazonaws&logoColor=white) ![Azure Databricks](https://img.shields.io/badge/Azure%20Databricks-111111?style=flat-square&logo=databricks&logoColor=white) ![Snowflake](https://img.shields.io/badge/Snowflake-111111?style=flat-square&logo=snowflake&logoColor=white) |
 | **Eng & Visualization** | ![Docker](https://img.shields.io/badge/Docker-111111?style=flat-square&logo=docker&logoColor=white) ![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=flat-square&logo=fastapi&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-111111?style=flat-square&logo=powerbi&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-111111?style=flat-square&logo=plotly&logoColor=white) |
+
 
 ---
 
